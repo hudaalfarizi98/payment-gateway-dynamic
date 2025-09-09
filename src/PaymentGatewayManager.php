@@ -5,6 +5,7 @@ namespace PaymentGatewayManager;
 use PaymentGatewayManager\Contracts\PaymentGatewayInterface;
 use PaymentGatewayManager\Providers\MidtransService;
 use PaymentGatewayManager\Providers\XenditService;
+use PaymentGatewayManager\Providers\DuitkuService;
 
 class PaymentGatewayManager
 {
@@ -18,6 +19,9 @@ class PaymentGatewayManager
                 break;
             case 'xendit':
                 $this->provider = new XenditService($config);
+                break;
+            case 'duitku':
+                $this->provider = new DuitkuService($config);
                 break;
             default:
                 throw new \Exception("Provider not supported");
