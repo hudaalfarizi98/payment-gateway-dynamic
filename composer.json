@@ -12,6 +12,7 @@
         "php": ">=7.4",
         "midtrans/midtrans-php": "^2.6",
         "xendit/xendit-php": "^2.4",
-        "duitkupg/duitku-php": "dev-master"
+        "duitkupg/duitku-php": "dev-master",
+        "muhammadnan/tripay-payment-gateway": "dev-main"
     }
 }

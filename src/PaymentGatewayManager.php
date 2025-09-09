@@ -6,6 +6,7 @@ use PaymentGatewayManager\Contracts\PaymentGatewayInterface;
 use PaymentGatewayManager\Providers\MidtransService;
 use PaymentGatewayManager\Providers\XenditService;
 use PaymentGatewayManager\Providers\DuitkuService;
+use PaymentGatewayManager\Providers\TripayService;
 
 class PaymentGatewayManager
 {
@@ -22,6 +23,9 @@ class PaymentGatewayManager
                 break;
             case 'duitku':
                 $this->provider = new DuitkuService($config);
+                break;
+            case 'tripay':
+                $this->provider = new TripayService($config);
                 break;
             default:
                 throw new \Exception("Provider not supported");
